@@ -14,7 +14,9 @@
       "releaseDate": "2024-02-28",
       "showtimes": ["10:00", "13:30", "17:00", "20:30"],
       "isTrending": true,
-      "audienceScore": 95
+      "audienceScore": 95,
+      "year": 2024,
+      "language": "Inglés"
     },
     {
       "id": "m6",
@@ -30,7 +32,9 @@
       "releaseDate": "2001-07-20",
       "showtimes": ["12:30", "16:15", "19:00"],
       "isTrending": true,
-      "audienceScore": 99
+      "audienceScore": 99,
+      "year": 2001,
+      "language": "Japonés"
     },
     {
       "id": "m7",
@@ -46,7 +50,9 @@
       "releaseDate": "2021-03-08",
       "showtimes": ["14:00", "18:00", "21:30"],
       "isTrending": true,
-      "audienceScore": 96
+      "audienceScore": 96,
+      "year": 2021,
+      "language": "Japonés"
     },
     {
       "id": "m8",
@@ -62,7 +68,9 @@
       "releaseDate": "2004-11-20",
       "showtimes": ["11:00", "15:00", "18:45"],
       "isTrending": false,
-      "audienceScore": 95
+      "audienceScore": 95,
+      "year": 2004,
+      "language": "Japonés"
     },
     {
       "id": "m10",
@@ -78,7 +86,9 @@
       "releaseDate": "2005-09-23",
       "showtimes": ["13:00", "15:30", "18:00"],
       "isTrending": true,
-      "audienceScore": 92
+      "audienceScore": 92,
+      "year": 2005,
+      "language": "Inglés"
     },
     {
       "id": "m11",
@@ -94,7 +104,9 @@
       "releaseDate": "1993-10-29",
       "showtimes": ["14:15", "16:45", "19:30"],
       "isTrending": false,
-      "audienceScore": 94
+      "audienceScore": 94,
+      "year": 1993,
+      "language": "Inglés"
     },
     {
       "id": "m12",
@@ -110,7 +122,9 @@
       "releaseDate": "1990-12-07",
       "showtimes": ["11:30", "17:15", "20:00"],
       "isTrending": false,
-      "audienceScore": 91
+      "audienceScore": 91,
+      "year": 1990,
+      "language": "Inglés"
     },
     {
       "id": "m13",
@@ -126,7 +140,9 @@
       "releaseDate": "2014-11-05",
       "showtimes": ["12:00", "16:00", "20:15"],
       "isTrending": true,
-      "audienceScore": 98
+      "audienceScore": 98,
+      "year": 2014,
+      "language": "Inglés"
     },
     {
       "id": "m14",
@@ -142,15 +158,199 @@
       "releaseDate": "2008-07-16",
       "showtimes": ["10:30", "14:45", "19:00", "22:30"],
       "isTrending": true,
-      "audienceScore": 99
+      "audienceScore": 99,
+      "year": 2008,
+      "language": "Inglés"
+    },
+    {
+      "id": "m11",
+      "title": "Deadpool & Wolverine",
+      "synopsis": "Wolverine se recupera de sus heridas cuando se cruza con Deadpool. Forman un equipo de equipo para derrotar a un enemigo común en una aventura que alterará la historia del universo cinematográfico.",
+      "director": "Shawn Levy",
+      "cast": ["Ryan Reynolds", "Hugh Jackman", "Emma Corrin"],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/6aY3OzCIdxoBMYdiH5s17rWFFFA.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/9l1eZiJHmhr5jIlthMdJN5WYoff.jpg",
+      "duration": 127,
+      "rating": "R",
+      "genres": ["Acción", "Comedia", "Ciencia Ficción"],
+      "releaseDate": "2024-07-25",
+      "showtimes": ["14:00", "16:45", "19:30", "22:15"],
+      "isTrending": true,
+      "audienceScore": 96,
+      "year": 2024,
+      "language": "Inglés"
+    },
+    {
+      "id": "m12",
+      "title": "Intensa-Mente 2",
+      "synopsis": "Las vocecitas dentro de la cabeza de Riley la conocen por dentro y por fuera, pero el próximo verano todo cambia cuando Intensa-Mente 2 introduce una nueva emoción: Ansiedad.",
+      "director": "Kelsey Mann",
+      "cast": ["Amy Poehler", "Maya Hawke", "Kensington Tallman"],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/4HEJdpcmTGm3BWWic31G4aCnuC6.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/stKGOm8UyhuLPR9sZLjs5AkmncA.jpg",
+      "duration": 96,
+      "rating": "PG",
+      "genres": ["Animación", "Comedia", "Fantasía"],
+      "releaseDate": "2024-06-13",
+      "showtimes": ["10:30", "12:45", "15:00", "17:15"],
+      "isTrending": true,
+      "audienceScore": 95,
+      "year": 2024,
+      "language": "Español Latino"
+    },
+    {
+      "id": "m13",
+      "title": "Godzilla x Kong: El Nuevo Imperio",
+      "synopsis": "Una aventura cinematográfica completamente nueva, que enfrentará al todopoderoso Kong y al temible Godzilla contra una colosal amenaza no descubierta escondida dentro de nuestro mundo.",
+      "director": "Adam Wingard",
+      "cast": ["Rebecca Hall", "Brian Tyree Henry", "Dan Stevens"],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/2YqZ6IyFk7menirwziJvfoVvSOh.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/tpiqEVTLRz2Mq7eLq5DT8jSrp71.jpg",
+      "duration": 115,
+      "rating": "PG-13",
+      "genres": ["Acción", "Ciencia Ficción"],
+      "releaseDate": "2024-03-27",
+      "showtimes": ["11:00", "13:45", "16:30", "19:15", "22:00"],
+      "isTrending": false,
+      "audienceScore": 89,
+      "year": 2024,
+      "language": "Inglés"
+    },
+    {
+      "id": "m14",
+      "title": "Un Lugar en el Silencio: Día Uno",
+      "synopsis": "Descubre por qué nuestro mundo se quedó en silencio. Testigo del día en que el mundo se sumió en el silencio y la supervivencia dependía de hacer el menor ruido posible urbano.",
+      "director": "Michael Sarnoski",
+      "cast": ["Lupita Nyong'o", "Joseph Quinn", "Alex Wolff"],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/i91SgC0uQa3fb68foFS3zgaMUuD.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/yDHYTfA3R0jFYba16ZBRWUP1Z9k.jpg",
+      "duration": 100,
+      "rating": "PG-13",
+      "genres": ["Terror", "Ciencia Ficción", "Thriller"],
+      "releaseDate": "2024-06-27",
+      "showtimes": ["16:00", "18:30", "21:00", "23:15"],
+      "isTrending": false,
+      "audienceScore": 84,
+      "year": 2024,
+      "language": "Inglés"
+    },
+    {
+      "id": "m15",
+      "title": "Kung Fu Panda 4",
+      "synopsis": "Después de tres aventuras desafiando a la muerte derrotando a villanos de clase mundial, Po es llamado por el destino para convertirse en el Líder Espiritual del Valle de la Paz.",
+      "director": "Mike Mitchell",
+      "cast": ["Jack Black", "Awkwafina", "Viola Davis"],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7JspmokDnpm8SEg28wtstfGps0K.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/kYgQzzjNis5jCg2mB3pD0X5Aylb.jpg",
+      "duration": 94,
+      "rating": "PG",
+      "genres": ["Animación", "Acción", "Comedia"],
+      "releaseDate": "2024-03-07",
+      "showtimes": ["09:30", "11:45", "14:00"],
+      "isTrending": false,
+      "audienceScore": 91,
+      "year": 2024,
+      "language": "Español Latino"
+    },
+    {
+      "id": "m16",
+      "title": "1917",
+      "synopsis": "En el apogeo de la Primera Guerra Mundial, dos jóvenes soldados británicos reciben una misión aparentemente imposible: cruzar territorio enemigo para entregar un mensaje que evitará un ataque mortal contra cientos de soldados.",
+      "director": "Sam Mendes",
+      "cast": ["George MacKay", "Dean-Charles Chapman", "Mark Strong"],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/aeCHv2Cwmum1Wc8a4NiGogdDDoA.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/cqa3saYc4epnrvZqE0yS7Z147I7.jpg",
+      "duration": 110,
+      "rating": "R",
+      "genres": ["Guerra", "Drama", "Acción"],
+      "releaseDate": "2019-12-25",
+      "showtimes": ["13:00", "16:00", "19:00"],
+      "isTrending": false,
+      "audienceScore": 88,
+      "year": 2019,
+      "language": "Inglés"
+    },
+    {
+      "id": "m17",
+      "title": "El Viaje de Chihiro",
+      "synopsis": "Chihiro se adentra en un mundo mágico regido por una bruja para salvar a sus padres, quienes han sido transformados en cerdos.",
+      "director": "Hayao Miyazaki",
+      "cast": ["Rumi Hiiragi", "Miyu Irino", "Mari Natsuki"],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/laXrmaTRuroArSPfsGlvTbeWxVA.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/mSXzIEYQItE10634y1yC2YvHwXF.jpg",
+      "duration": 125,
+      "rating": "PG",
+      "genres": ["Anime", "Fantasía", "Aventura"],
+      "releaseDate": "2001-07-20",
+      "showtimes": ["10:00", "12:30", "15:00", "17:30"],
+      "isTrending": true,
+      "audienceScore": 96,
+      "year": 2001,
+      "language": "Japonés"
+    },
+    {
+      "id": "m18",
+      "title": "007: Sin tiempo para morir",
+      "synopsis": "James Bond ha dejado el servicio activo. Su paz dura poco cuando su viejo amigo de la CIA, Felix Leiter, aparece pidiendo ayuda, llevándolo al rastro de un misterioso villano armado con nueva tecnología.",
+      "director": "Cary Joji Fukunaga",
+      "cast": ["Daniel Craig", "Rami Malek", "Léa Seydoux"],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/r9kkyXTEibeNAvCTJ32VfTuklBm.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/r2GAjd4rNOHJh6i6Y0FntmYuPQW.jpg",
+      "duration": 163,
+      "rating": "PG-13",
+      "genres": ["Acción", "Thriller", "Aventura"],
+      "releaseDate": "2021-09-29",
+      "showtimes": ["14:30", "18:00", "21:30"],
+      "isTrending": false,
+      "audienceScore": 88,
+      "year": 2021,
+      "language": "Inglés"
+    },
+    {
+      "id": "m19",
+      "title": "Kimi no Na wa (Your Name)",
+      "synopsis": "Dos adolescentes comparten una profunda y mágica conexión al descubrir que intercambian cuerpos, comenzando una búsqueda desesperada para conocerse.",
+      "director": "Makoto Shinkai",
+      "cast": ["Ryunosuke Kamiki", "Mone Kamishiraishi"],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/6qt4boe1IWfoffBF2P0QKOCSYUr.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/dIWwZW7dJJtqN0bEGEsHlzM4FIE.jpg",
+      "duration": 106,
+      "rating": "PG",
+      "genres": ["Anime", "Romance", "Fantasía"],
+      "releaseDate": "2016-08-26",
+      "showtimes": ["11:15", "13:30", "15:45"],
+      "isTrending": true,
+      "audienceScore": 94,
+      "year": 2016,
+      "language": "Japonés"
+    },
+    {
+      "id": "m20",
+      "title": "Dunkerque (Dunkirk)",
+      "synopsis": "Cientos de miles de soldados británicos y tropas aliadas están rodeados por fuerzas enemigas y una feroz batalla. Atrapados en la playa con sus espaldas al mar, enfrentan una situación imposible.",
+      "director": "Christopher Nolan",
+      "cast": ["Fionn Whitehead", "Tom Hardy", "Mark Rylance"],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/to21T9dJtVoHDQbhHTpcugx7cgf.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/tcheoA2nPATCm2vvXw2hVQoaEFD.jpg",
+      "duration": 106,
+      "rating": "PG-13",
+      "genres": ["Guerra", "Acción", "Drama"],
+      "releaseDate": "2017-07-13",
+      "showtimes": ["18:15", "20:30", "22:45"],
+      "isTrending": false,
+      "audienceScore": 81,
+      "year": 2017,
+      "language": "Inglés"
     }
   ],
   "categories": [
     "Todos",
     "Anime",
     "Estrenos",
+    "Tendencias",
     "Fantasía",
     "Acción",
+    "Guerra",
     "Drama",
     "Animación",
     "Ciencia Ficción",

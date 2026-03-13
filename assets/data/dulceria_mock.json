@@ -1,0 +1,95 @@
+{
+  "products": [
+    {
+      "id": "d1",
+      "name": "Mega Combo",
+      "description": "Palomitas grandes + 2 Sodas grandes",
+      "price": 18.50,
+      "imageUrl": "https://images.unsplash.com/photo-1585647347483-22b66260dfff?w=400&h=300&fit=crop",
+      "category": "Combos",
+      "isBestSeller": true
+    },
+    {
+      "id": "d2",
+      "name": "Family Feast",
+      "description": "2 Palomitas grandes + 4 Sodas + Nachos",
+      "price": 28.00,
+      "imageUrl": "https://images.unsplash.com/photo-1578849278619-e73505e9610f?w=400&h=300&fit=crop",
+      "category": "Combos",
+      "isBestSeller": false
+    },
+    {
+      "id": "d3",
+      "name": "Coca-Cola Clásica",
+      "description": "Soda helada 500ml",
+      "price": 4.50,
+      "imageUrl": "https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=400&h=300&fit=crop",
+      "category": "Sodas & Drinks",
+      "isBestSeller": false
+    },
+    {
+      "id": "d4",
+      "name": "Gomitas de Frutas",
+      "description": "Bolsa grande de gomitas variadas",
+      "price": 6.50,
+      "imageUrl": "https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?w=400&h=300&fit=crop",
+      "category": "Candies",
+      "isBestSeller": false
+    },
+    {
+      "id": "d5",
+      "name": "Choco Bites",
+      "description": "Bolitas de chocolate con leche",
+      "price": 7.00,
+      "imageUrl": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=400&h=300&fit=crop",
+      "category": "Candies",
+      "isBestSeller": false
+    },
+    {
+      "id": "d6",
+      "name": "Nacho Supreme",
+      "description": "Nachos grandes con queso cheddar",
+      "price": 9.50,
+      "imageUrl": "https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?w=400&h=300&fit=crop",
+      "category": "Combos",
+      "isBestSeller": false
+    },
+    {
+      "id": "d7",
+      "name": "Palomitas Grandes",
+      "description": "Palomitas de maíz con mantequilla",
+      "price": 8.00,
+      "imageUrl": "https://images.unsplash.com/photo-1585735026703-e2bfafb1739a?w=400&h=300&fit=crop",
+      "category": "Popcorn",
+      "isBestSeller": true
+    },
+    {
+      "id": "d8",
+      "name": "Palomitas Medianas",
+      "description": "Palomitas de maíz con sal",
+      "price": 5.50,
+      "imageUrl": "https://images.unsplash.com/photo-1578849278619-e73505e9610f?w=400&h=300&fit=crop",
+      "category": "Popcorn",
+      "isBestSeller": false
+    },
+    {
+      "id": "d9",
+      "name": "Agua 500ml",
+      "description": "Agua natural purificada",
+      "price": 2.50,
+      "imageUrl": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=400&h=300&fit=crop",
+      "category": "Sodas & Drinks",
+      "isBestSeller": false
+    },
+    {
+      "id": "d10",
+      "name": "Milky Bar",
+      "description": "Barra de chocolate con leche",
+      "price": 3.50,
+      "imageUrl": "https://images.unsplash.com/photo-1575377427642-087cf684f29d?w=400&h=300&fit=crop",
+      "category": "Candies",
+      "isBestSeller": false
+    }
+  ],
+  "categories": ["Todos", "Combos", "Popcorn", "Sodas & Drinks", "Candies"]
+}
